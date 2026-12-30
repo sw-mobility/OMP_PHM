@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Editors
+.idea/
+.vscode/
+*.swp
+.DS_Store
+
+# Local settings and secrets: never commit these
+.env
+.env.*
+configs/*.yaml
+!configs/*.example.yaml
+*.pem
+*.key
+
+# Checkpoints, run outputs and data (top level only)
+/*outputs/
+/data/
+*.pt
+*.pth
+*.onnx
+*.pkl
+
+# Archives
+*.zip

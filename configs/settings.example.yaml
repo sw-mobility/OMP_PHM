@@ -1,0 +1,30 @@
+# Example settings. Copy to configs/settings.yaml (git-ignored) and adjust.
+#
+# This file holds run parameters only. ${NAME} is replaced by the environment
+# variable NAME; ${NAME:-fallback} uses "fallback" when NAME is unset.
+
+data:
+  source: random             # a name registered in modeldev.data
+  input_shape: [8]           # shape of one input sample
+  output_shape: [1]          # shape of one target sample
+  train_samples: 512
+  eval_samples: 128
+  transform: identity        # identity | standardize
+  options: {}
+
+model:
+  name: placeholder          # a name registered in modeldev.models
+  params: {}
+
+training:
+  epochs: 5
+  batch_size: 32
+  learning_rate: 0.001
+  loss: mse                  # mse | mae
+  seed: 0
+  device: cpu
+
+output:
+  directory: outputs
+  store: local               # a name registered in modeldev.stores
+  metrics: [mse, mae]
